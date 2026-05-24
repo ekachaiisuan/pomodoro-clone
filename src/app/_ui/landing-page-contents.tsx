@@ -1,22 +1,33 @@
 "use client";
 
 import Link from "next/link";
+import { BarChart3, ListTodo, Settings2, Timer } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
 
-// =============================================================================
-// LANDING PAGE CONTENTS - Public landing page UI
-// =============================================================================
-//
-// WHY: Client component for the public landing page with interactive elements.
-// Provides entry point for unauthenticated users.
-//
-// EXTEND THIS:
-//   - Add feature highlights
-//   - Add pricing information
-//   - Add testimonials
-//   - Add call-to-action sections
-// =============================================================================
+
+const FEATURES = [
+  {
+    description: 'Stay in the zone with a customizable Pomodoro-style timer. Work in focused intervals with built-in breaks to maintain peak productivity.',
+    icon: Timer,
+    title: "Focus Timer"
+  },
+  {
+    description: 'Organize your work into clear, actionable tasks. Prioritize what matters and check off items as you complete them.',
+    icon: ListTodo,
+    title: "Task Management"
+  },
+  {
+    description: 'Track your focus sessions over time.Build streaks, see your most productive days, and watch your habits improve.',
+    icon: BarChart3,
+    title: "Statistics & Streaks"
+  },
+  {
+    description: "Tailor timer durations, break lengths, and notifications to fit your personal workflow.",
+    icon: Settings2,
+    title: "Customization",
+  }
+]
 
 export const LandingPageContents = () => {
   return (
